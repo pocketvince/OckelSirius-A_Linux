@@ -38,3 +38,7 @@ Because I haven't found any equivalent project on internet, so... let's go!
 
 Readme generator: https://www.makeareadme.com/
 
+
+## License
+
+MIT, see [LICENSE](LICENSE).
